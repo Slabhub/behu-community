@@ -1,0 +1,18 @@
+{
+  "id": "ornek.nabiz",
+  "name": "Not Nabzı",
+  "version": "1.0.0",
+  "minAppVersion": "0.1.0",
+  "apiVersion": 1,
+  "author": "ornek",
+  "description": "Notun nabzı: görev ilerlemesi, nabız grafiği bloğu, {{ilerleme:60}} çubuğu, sahne kartında başlıklar ve geri bağlantılar.",
+  "permissions": ["vault:read", "index:read"],
+  "styles": "styles.css",
+  "locales": ["tr", "en"],
+  "activationEvents": ["onStartup"],
+  "contributes": {
+    "commands": [{ "id": "summary", "title": { "key": "cmd.summary" }, "hotkey": "Mod+Alt+N" }],
+    "settings": { "fields": [{ "key": "color", "type": "select", "label": { "key": "set.color" }, "default": "accent", "options": [
+      { "value": "accent", "label": { "key": "color.accent" } }, { "value": "green", "label": { "key": "color.green" } }, { "value": "pink", "label": { "key": "color.pink" } } ] }] }
+  }
+}

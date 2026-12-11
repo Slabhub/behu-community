@@ -1,0 +1,3 @@
+{ "cmd.summary": "Show note pulse", "set.color": "Bar colour", "color.accent": "Theme accent", "color.green": "Green", "color.pink": "Pink",
+  "status": "tasks {done}/{all}", "summary": "{words} words · tasks {done}/{all}", "slash.chart": "Pulse chart", "slash.progress": "Progress bar",
+  "sel.tasks": "Turn lines into tasks", "card.title": "Note pulse", "card.why": "summary of the open note", "card.headings": "Headings ({n})", "card.backlinks": "Linking here ({n})" }

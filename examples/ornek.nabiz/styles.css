@@ -1,0 +1,12 @@
+.nabiz-track { display: inline-block; flex: 1 1 auto; min-width: 80px; height: 8px; border-radius: 999px; background: var(--background-modifier-border); overflow: hidden; vertical-align: middle; }
+.nabiz-fill { display: block; height: 100%; border-radius: 999px; transition: width .3s ease; }
+.nabiz-chart { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; border: 1px solid var(--background-modifier-border); border-radius: 10px; background: var(--background-secondary); }
+.nabiz-row { display: flex; align-items: center; gap: 10px; }
+.nabiz-label { width: 8em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nabiz-num { color: var(--text-muted); font-size: .85em; font-variant-numeric: tabular-nums; min-width: 3em; text-align: right; }
+.nabiz-inline { display: inline-flex; align-items: center; gap: 6px; }
+.nabiz-inline .nabiz-track { width: 90px; flex: none; }
+.nabiz-card { display: flex; flex-direction: column; gap: 4px; }
+.nabiz-head { margin-top: 6px; font-size: .78em; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: .04em; }
+.nabiz-item { font-size: .92em; }
+.nabiz-link { text-align: left; background: none; border: 0; padding: 2px 0; color: var(--link-color); cursor: pointer; font: inherit; }

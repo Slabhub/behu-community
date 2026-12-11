@@ -1,0 +1,3 @@
+{ "cmd.summary": "Not nabzını göster", "set.color": "Çubuk rengi", "color.accent": "Tema vurgusu", "color.green": "Yeşil", "color.pink": "Pembe",
+  "status": "görev {done}/{all}", "summary": "{words} sözcük · görev {done}/{all}", "slash.chart": "Nabız grafiği", "slash.progress": "İlerleme çubuğu",
+  "sel.tasks": "Satırları görev yap", "card.title": "Not nabzı", "card.why": "açık notun özeti", "card.headings": "Başlıklar ({n})", "card.backlinks": "Buraya bağlananlar ({n})" }

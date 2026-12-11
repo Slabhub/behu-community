@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "liman-gecesi",
+      "name": "Harbour Night",
+      "author": "ornek",
+      "description": "Gece denizi tonlarında açık ve koyu kipli tema.",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "theme.json",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/liman-gecesi/theme.json",
+          "sha256": "38e8e1d2830aea835d83201717bd2ba0f06aa292b9629a499aaa55402ed0cd21"
+        },
+        {
+          "path": "theme.css",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/liman-gecesi/theme.css",
+          "sha256": "5a40ff98c2f26b88876d343494aca8dfe81199d0536dd8695adb844d37f87245"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/liman-gecesi/README.md",
+          "sha256": "cf0d60b47fb61e1d5328547fe7cb3e59c4ef43b15f1b35e6e8474d20bd7b7a7b"
+        },
+        {
+          "path": "preview.png",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/liman-gecesi/preview.png",
+          "sha256": "a23d321a38aad4579cc42eb7016ea69bac7aec9a358f43fe84b5b7dc22d4f7e5"
+        }
+      ]
+    }
+  ],
+  "plugins": [
+    {
+      "id": "ornek.nabiz",
+      "name": "Not Nabzı",
+      "author": "ornek",
+      "description": "Notun nabzı: görev ilerlemesi, nabız grafiği bloğu, {{ilerleme:60}} çubuğu, sahne kartında başlıklar ve geri bağlantılar.",
+      "version": "1.0.0",
+      "permissions": [
+        "vault:read",
+        "index:read"
+      ],
+      "files": [
+        {
+          "path": "plugin.json",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/ornek.nabiz/plugin.json",
+          "sha256": "2ab2e4ca4cd4a4d18fca2f635e1763f2801236e8c1136fe1bb474ea2aec5de52"
+        },
+        {
+          "path": "main.js",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/ornek.nabiz/main.js",
+          "sha256": "446e4bfd3da770913eee810c4d5ecc806f5c8ac42657e5e0c566da587c1bef4a"
+        },
+        {
+          "path": "styles.css",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/ornek.nabiz/styles.css",
+          "sha256": "1e86c1a0a0b63a98213b4b2f0d07307345dd939b8e3dac953db12540d6345b70"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/ornek.nabiz/README.md",
+          "sha256": "2953b236d3828a7272cb9469c09417b3bbc601906ba410b339b64478e22ad08b"
+        },
+        {
+          "path": "preview.png",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/ornek.nabiz/preview.png",
+          "sha256": "b17f9205d53898cee12b46891b747f0c5f634b60e3f8a4260238dd149d10043e"
+        },
+        {
+          "path": "images/demo.gif",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/ornek.nabiz/images/demo.gif",
+          "sha256": "5110b7b8ca3b30153cf791486b9a83e9c3a9539f30f4f75c1e2e3769d13a9322"
+        },
+        {
+          "path": "lang/en.json",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/ornek.nabiz/lang/en.json",
+          "sha256": "50ef3ddcda4a2a8e8014a4c599ab4d85dd971290a0ddccd6703b4d5d1051e0ba"
+        },
+        {
+          "path": "lang/tr.json",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/ornek.nabiz/lang/tr.json",
+          "sha256": "19e25b3d8c9bac243bc6d000c5777d4e56ef3c04b1cee3c18c4fc8584270e9a7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "your-theme",
+  "name": { "en": "Your Theme", "tr": "Temanız" },
+  "version": "1.0.0",
+  "author": "yourname",
+  "license": "MIT",
+  "minApp": "0.1.0",
+  "modes": ["light", "dark"],
+  "tokens": {
+    "light": {
+      "bg": "#fbfaf7", "bg-side": "#f2f0ea", "surface": "#ffffff", "surface-sunk": "#efece4", "border": "#e2ded3", "border-strong": "#c9c3b4",
+      "text": "#1f1d1a", "text-muted": "#6a655b", "text-faint": "#9b968a",
+      "beam": "#a8591c", "beam-hover": "#8f4a14", "beam-soft": "#f6e6d6", "on-beam": "#ffffff",
+      "link": "#1f6f78", "tag": "#5b4a8a", "tag-bg": "#ece7f6", "hover": "#ece9e0", "selection": "#f1ddc6",
+      "ok": "#2e7d4f", "warn": "#a8730f", "danger": "#b23a32"
+    },
+    "dark": {
+      "bg": "#161513", "bg-side": "#1c1b18", "surface": "#211f1c", "surface-sunk": "#121110", "border": "#2e2c27", "border-strong": "#45423a",
+      "text": "#e8e4da", "text-muted": "#a8a296", "text-faint": "#716c62",
+      "beam": "#e39a54", "beam-hover": "#f0ad6c", "beam-soft": "#3a2a1b", "on-beam": "#1a120a",
+      "link": "#77c3cb", "tag": "#bfaef0", "tag-bg": "#2b2540", "hover": "#26241f", "selection": "#4a3622",
+      "ok": "#6cc08f", "warn": "#d9a441", "danger": "#e0766d"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "liman-gecesi",
+  "name": { "tr": "Liman Gecesi", "en": "Harbour Night" },
+  "version": "1.0.0",
+  "author": "ornek",
+  "license": "MIT",
+  "minApp": "0.1.0",
+  "modes": ["light", "dark"],
+  "tokens": {
+    "light": {
+      "bg": "#f6f8fa", "bg-side": "#e9eef3", "surface": "#ffffff", "surface-sunk": "#e4ebf1", "border": "#d3dde6", "border-strong": "#b3c2d0",
+      "text": "#14222f", "text-muted": "#516475", "text-faint": "#8396a6",
+      "beam": "#0f7c82", "beam-hover": "#0a656a", "beam-soft": "#d6eeee", "on-beam": "#ffffff",
+      "link": "#1b66a8", "tag": "#8a4b14", "tag-bg": "#f7e8d6", "hover": "#e2eaf1", "selection": "#c4e3e4",
+      "ok": "#23794f", "warn": "#9a6a08", "danger": "#b33a3a", "radius-md": "12px", "radius-sm": "8px"
+    },
+    "dark": {
+      "bg": "#0c141c", "bg-side": "#0f1a24", "surface": "#14222f", "surface-sunk": "#091019", "border": "#1f3142", "border-strong": "#314a61",
+      "text": "#dce8f1", "text-muted": "#93a9bb", "text-faint": "#5e7386",
+      "beam": "#f2b24c", "beam-hover": "#ffc46b", "beam-soft": "#33291a", "on-beam": "#1c1204",
+      "link": "#7fd0d6", "tag": "#f5c98a", "tag-bg": "#2c2417", "hover": "#182838", "selection": "#27435c",
+      "ok": "#6ac79a", "warn": "#e3ab45", "danger": "#ee7c72", "radius-md": "12px", "radius-sm": "8px"
+    }
+  }
+}

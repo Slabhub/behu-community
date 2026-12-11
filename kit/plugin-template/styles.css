@@ -1,0 +1,2 @@
+/* Prefix your class names with your plugin id, and use theme variables so every theme works. */
+.yourname-hello { color: var(--text-muted); font-variant-numeric: tabular-nums; }

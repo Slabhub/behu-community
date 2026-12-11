@@ -1,0 +1,4 @@
+/* Liman Gecesi: renkler theme.json'da; burada yalnız birkaç dokunuş. Ağdan hiçbir şey yüklenmez. */
+.markdown-source-view .cm-header-1 { letter-spacing: -0.015em; border-bottom: 2px solid var(--interactive-accent); padding-bottom: 4px; }
+.markdown-source-view .cm-header-2 { color: var(--interactive-accent); }
+.markdown-source-view blockquote, .markdown-source-view .cm-quote { font-style: italic; }

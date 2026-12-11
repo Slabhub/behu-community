@@ -1,0 +1,17 @@
+{
+  "id": "yourname.hello",
+  "name": "Hello",
+  "version": "1.0.0",
+  "minAppVersion": "0.1.0",
+  "apiVersion": 1,
+  "author": "yourname",
+  "description": "Inserts a greeting and counts how often you say hello.",
+  "permissions": [],
+  "styles": "styles.css",
+  "locales": ["en", "tr"],
+  "activationEvents": ["onStartup"],
+  "contributes": {
+    "commands": [{ "id": "hello", "title": { "key": "cmd.hello" }, "hotkey": "Mod+Alt+H" }],
+    "settings": { "fields": [{ "key": "greeting", "type": "string", "label": { "key": "set.greeting" }, "default": "Merhaba" }] }
+  }
+}
