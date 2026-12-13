@@ -84,6 +84,44 @@
           "sha256": "19e25b3d8c9bac243bc6d000c5777d4e56ef3c04b1cee3c18c4fc8584270e9a7"
         }
       ]
+    },
+    {
+      "id": "slabhub.excalidraw",
+      "name": "Excalidraw",
+      "author": "slabhub",
+      "description": "Excalidraw çizimlerini BeHu'da açar ve düzenler; notlara çizimin görüntüsünü gömer. / Open and edit Excalidraw drawings; embed their picture in notes.",
+      "version": "1.0.0",
+      "permissions": [
+        "vault:read",
+        "vault:write"
+      ],
+      "files": [
+        {
+          "path": "plugin.json",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/plugin.json",
+          "sha256": "525405d7fd33ae2d7f08763c0133f4e6214c61cb8fb259923853afcd94a1e3be"
+        },
+        {
+          "path": "main.js",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/main.js",
+          "sha256": "111ca9eb1b87fcfcb3f0bc4cef8d6fe90973dba96503bc4ac70463d01546d420"
+        },
+        {
+          "path": "styles.css",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/styles.css",
+          "sha256": "974ce962f693862c46fc08378bce5d8bbb6ddcead8c122fc3b82f2fa9b69fe9f"
+        },
+        {
+          "path": "README.md",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/README.md",
+          "sha256": "2111d534250c289eaad670092d0d4e32196a0ac084a80432a927d976b73da5d8"
+        },
+        {
+          "path": "preview.png",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/preview.png",
+          "sha256": "0850fbfaa795e9a30b3f9edf7dd24d05a29578ee7dd2bdf3e4eb33517f896ccc"
+        }
+      ]
     }
   ]
 }
