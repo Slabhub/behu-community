@@ -1,12 +1,277 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "models": [],
   "packs": [
-    {"id": "multi-light", "name": {"en": "Light", "tr": "Hafif"}, "description": {"en": "Small models for machines with less than 8 GB of memory.", "tr": "8 GB'tan az bellekli bilgisayarlar için küçük modeller."}, "lang": "multi", "min_ram_gb": 0, "default": true, "picks": {"embed": "qwen3-embedding-0.6b", "generate": "qwen3.5-0.8b"}},
-    {"id": "multi-balanced", "name": {"en": "Balanced", "tr": "Dengeli"}, "description": {"en": "For 8 GB of memory, with a small reranker.", "tr": "8 GB bellek için; küçük bir sıralayıcıyla."}, "lang": "multi", "min_ram_gb": 8, "default": true, "picks": {"embed": "qwen3-embedding-0.6b", "generate": "qwen3.5-2b", "rerank": "qwen3-reranker-0.6b-q4"}},
-    {"id": "multi-strong", "name": {"en": "Strong", "tr": "Güçlü"}, "description": {"en": "For 16 GB of memory.", "tr": "16 GB bellek için."}, "lang": "multi", "min_ram_gb": 16, "default": true, "picks": {"embed": "qwen3-embedding-0.6b", "generate": "qwen3.5-2b", "rerank": "qwen3-reranker-0.6b"}},
-    {"id": "multi-full", "name": {"en": "Full", "tr": "Tam"}, "description": {"en": "For 32 GB and more, with the large reranker.", "tr": "32 GB ve üstü için; büyük sıralayıcıyla."}, "lang": "multi", "min_ram_gb": 32, "default": true, "picks": {"embed": "qwen3-embedding-0.6b", "generate": "qwen3.5-2b", "rerank": "qwen3-reranker-4b"}},
-    {"id": "tr-bilge", "name": {"en": "Turkish: Bilge embeddings", "tr": "Türkçe: Bilge gömme"}, "description": {"en": "An alternative to try: the Turkish and English embedding model Bilge. Not the default; compare it on your own notes.", "tr": "Denenebilecek bir seçenek: Türkçe ve İngilizce gömme modeli Bilge. Varsayılan değildir; kendi notlarınızda karşılaştırın."}, "lang": "tr", "min_ram_gb": 8, "default": false, "picks": {"embed": "bilge-embedding-1b", "generate": "qwen3.5-2b", "rerank": "qwen3-reranker-0.6b-q4", "stt": "seda-v0.1", "tts": "antalia-mini"}}
-  ]
+    {
+      "id": "multi-light",
+      "name": {
+        "en": "Light",
+        "tr": "Hafif"
+      },
+      "description": {
+        "en": "Small models for machines with less than 8 GB of memory.",
+        "tr": "8 GB'tan az bellekli bilgisayarlar için küçük modeller."
+      },
+      "lang": "multi",
+      "min_ram_gb": 0,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-0.8b",
+        "stt": "whisper-base"
+      }
+    },
+    {
+      "id": "multi-balanced",
+      "name": {
+        "en": "Balanced",
+        "tr": "Dengeli"
+      },
+      "description": {
+        "en": "For 8 GB of memory, with a small reranker.",
+        "tr": "8 GB bellek için; küçük bir sıralayıcıyla."
+      },
+      "lang": "multi",
+      "min_ram_gb": 8,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-2b",
+        "rerank": "qwen3-reranker-0.6b-q4",
+        "stt": "whisper-base"
+      }
+    },
+    {
+      "id": "multi-strong",
+      "name": {
+        "en": "Strong",
+        "tr": "Güçlü"
+      },
+      "description": {
+        "en": "For 16 GB of memory.",
+        "tr": "16 GB bellek için."
+      },
+      "lang": "multi",
+      "min_ram_gb": 16,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-2b",
+        "rerank": "qwen3-reranker-0.6b",
+        "stt": "whisper-small"
+      }
+    },
+    {
+      "id": "multi-full",
+      "name": {
+        "en": "Full",
+        "tr": "Tam"
+      },
+      "description": {
+        "en": "For 32 GB and more, with the large reranker.",
+        "tr": "32 GB ve üstü için; büyük sıralayıcıyla."
+      },
+      "lang": "multi",
+      "min_ram_gb": 32,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-2b",
+        "rerank": "qwen3-reranker-4b",
+        "stt": "whisper-small"
+      }
+    },
+    {
+      "id": "tr-bilge",
+      "name": {
+        "en": "Turkish: Bilge embeddings",
+        "tr": "Türkçe: Bilge gömme"
+      },
+      "description": {
+        "en": "An alternative to try: the Turkish and English embedding model Bilge. Not the default; compare it on your own notes.",
+        "tr": "Denenebilecek bir seçenek: Türkçe ve İngilizce gömme modeli Bilge. Varsayılan değildir; kendi notlarınızda karşılaştırın."
+      },
+      "lang": "tr",
+      "min_ram_gb": 8,
+      "default": false,
+      "picks": {
+        "embed": "bilge-embedding-1b",
+        "generate": "qwen3.5-2b",
+        "rerank": "qwen3-reranker-0.6b-q4",
+        "stt": "seda-v0.1",
+        "tts": "antalia-mini"
+      }
+    },
+    {
+      "id": "tr-light",
+      "name": {
+        "tr": "Türkçe hafif",
+        "en": "Turkish light"
+      },
+      "description": {
+        "tr": "Metin modelleri ile Türkçe ses tanıma ve seslendirme.",
+        "en": "Text models with Turkish speech recognition and voice."
+      },
+      "lang": "tr",
+      "min_ram_gb": 0,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-0.8b",
+        "stt": "seda-v0.1",
+        "tts": "antalia-mini"
+      }
+    },
+    {
+      "id": "en-light",
+      "name": {
+        "tr": "İngilizce hafif",
+        "en": "English light"
+      },
+      "description": {
+        "tr": "Metin modelleri ile İngilizce ses tanıma ve seslendirme.",
+        "en": "Text models with English speech recognition and voice."
+      },
+      "lang": "en",
+      "min_ram_gb": 0,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-0.8b",
+        "stt": "whisper-base.en",
+        "tts": "piper-en-ljspeech"
+      }
+    },
+    {
+      "id": "tr-balanced",
+      "name": {
+        "tr": "Türkçe dengeli",
+        "en": "Turkish balanced"
+      },
+      "description": {
+        "tr": "Metin modelleri ile Türkçe ses tanıma ve seslendirme.",
+        "en": "Text models with Turkish speech recognition and voice."
+      },
+      "lang": "tr",
+      "min_ram_gb": 8,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-2b",
+        "rerank": "qwen3-reranker-0.6b-q4",
+        "stt": "seda-v0.1",
+        "tts": "antalia-mini"
+      }
+    },
+    {
+      "id": "en-balanced",
+      "name": {
+        "tr": "İngilizce dengeli",
+        "en": "English balanced"
+      },
+      "description": {
+        "tr": "Metin modelleri ile İngilizce ses tanıma ve seslendirme.",
+        "en": "Text models with English speech recognition and voice."
+      },
+      "lang": "en",
+      "min_ram_gb": 8,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-2b",
+        "rerank": "qwen3-reranker-0.6b-q4",
+        "stt": "whisper-base.en",
+        "tts": "piper-en-ljspeech"
+      }
+    },
+    {
+      "id": "tr-strong",
+      "name": {
+        "tr": "Türkçe güçlü",
+        "en": "Turkish strong"
+      },
+      "description": {
+        "tr": "Metin modelleri ile Türkçe ses tanıma ve seslendirme.",
+        "en": "Text models with Turkish speech recognition and voice."
+      },
+      "lang": "tr",
+      "min_ram_gb": 16,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-2b",
+        "rerank": "qwen3-reranker-0.6b",
+        "stt": "seda-v0.1",
+        "tts": "antalia-mini"
+      }
+    },
+    {
+      "id": "en-strong",
+      "name": {
+        "tr": "İngilizce güçlü",
+        "en": "English strong"
+      },
+      "description": {
+        "tr": "Metin modelleri ile İngilizce ses tanıma ve seslendirme.",
+        "en": "Text models with English speech recognition and voice."
+      },
+      "lang": "en",
+      "min_ram_gb": 16,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-2b",
+        "rerank": "qwen3-reranker-0.6b",
+        "stt": "whisper-small",
+        "tts": "piper-en-ljspeech"
+      }
+    },
+    {
+      "id": "tr-full",
+      "name": {
+        "tr": "Türkçe tam",
+        "en": "Turkish full"
+      },
+      "description": {
+        "tr": "Metin modelleri ile Türkçe ses tanıma ve seslendirme.",
+        "en": "Text models with Turkish speech recognition and voice."
+      },
+      "lang": "tr",
+      "min_ram_gb": 32,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-2b",
+        "rerank": "qwen3-reranker-4b",
+        "stt": "seda-v0.1",
+        "tts": "antalia-mini"
+      }
+    },
+    {
+      "id": "en-full",
+      "name": {
+        "tr": "İngilizce tam",
+        "en": "English full"
+      },
+      "description": {
+        "tr": "Metin modelleri ile İngilizce ses tanıma ve seslendirme.",
+        "en": "Text models with English speech recognition and voice."
+      },
+      "lang": "en",
+      "min_ram_gb": 32,
+      "default": true,
+      "picks": {
+        "embed": "qwen3-embedding-0.6b",
+        "generate": "qwen3.5-2b",
+        "rerank": "qwen3-reranker-4b",
+        "stt": "whisper-small",
+        "tts": "piper-en-ljspeech"
+      }
+    }
+  ],
+  "notes": {
+    "tr": "Ses modelli Türkçe, İngilizce ve çok dilli paketler.",
+    "en": "Turkish, English and multilingual packs with speech models."
+  }
 }
