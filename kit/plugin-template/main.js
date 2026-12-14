@@ -4,6 +4,11 @@ export function activate(ctx) {
   let count = 0;
   let badge = null;
 
+  // Words: every visible text lives in lang/<code>.json (required). English is the fallback for languages you do not ship.
+  // Registrations take { key } so they follow the app language; inside your own DOM call ctx.t() when you draw.
+  const draw = () => { if (badge) badge.textContent = ctx.t("bar", { n: count }); };
+  ctx.i18n.onLocaleChange(draw);
+
   // a status bar item
   ctx.ui.registerBarItem({
     id: "count",
@@ -12,7 +17,7 @@ export function activate(ctx) {
       mount(el) {
         badge = el;
         el.className = "yourname-hello";
-        el.textContent = ctx.t("bar", { n: count });
+        draw();
         return () => { badge = null; };
       },
     },
@@ -21,11 +26,11 @@ export function activate(ctx) {
   // a command (palette + hotkey)
   ctx.commands.register({
     id: "hello",
-    title: ctx.t("cmd.hello"),
+    title: { key: "cmd.hello" },
     hotkey: "Mod+Alt+H",
     run: () => {
       count += 1;
-      if (badge) badge.textContent = ctx.t("bar", { n: count });
+      draw();
       ctx.ui.notice(ctx.settings.get("greeting"));
     },
   });
@@ -33,7 +38,7 @@ export function activate(ctx) {
   // a "/" menu item that inserts text; {cursor} marks where the caret lands
   ctx.slash.register({
     id: "greet",
-    title: () => ctx.t("slash.greet"),
+    title: { key: "slash.greet" },
     keywords: ["hello", "greeting"],
     insert: () => `${ctx.settings.get("greeting")} {cursor}`,
   });

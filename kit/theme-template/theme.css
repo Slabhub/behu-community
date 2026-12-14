@@ -1,2 +1,2 @@
-/* Optional. Scope rules with [data-mode="dark"] / :root:not([data-mode="dark"]). No @import, no remote url(): themes never use the network. */
+/* Optional. Scope rules with [data-mode="dark"] / :root:not([data-mode="dark"]). No CSS imports, no remote addresses: themes never use the network. */
 .markdown-source-view .cm-header-1 { letter-spacing: -0.01em; }

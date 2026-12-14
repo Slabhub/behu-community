@@ -73,7 +73,8 @@ export interface PluginManifest {
   /** Plugin API version the plugin was written against (defaults to 1). */
   apiVersion?: number;
   author: string;
-  description: string;
+  /** Plain, or per language ({"en":..,"tr":..}) with English as the fallback. */
+  description: string | Record<string, string>;
   /** Entry ES module, relative to the plugin folder. Default "main.js". */
   main?: string;
   /** Stylesheet(s), relative to the plugin folder. Injected on activate, removed on deactivate. */
@@ -602,6 +603,8 @@ export interface SlashItem {
 
 /** An item as the menu sees it: texts resolved in the active language and outlook. */
 export interface SlashResolved {
+  /** Name of the community plugin that added it (built-ins: none). */
+  source?: string;
   /** Global id "<pluginId>:<id>". */
   id: string;
   owner: string;

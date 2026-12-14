@@ -15,5 +15,16 @@ names.push(...readdirSync(dir).filter((f) => f.startsWith("preview") && picture.
 if (existsSync(join(dir, "images"))) names.push(...readdirSync(join(dir, "images")).filter((f) => picture.test(f)).map((f) => "images/" + f));
 if (plugin && existsSync(join(dir, "lang"))) names.push(...readdirSync(join(dir, "lang")).filter((f) => f.endsWith(".json")).map((f) => "lang/" + f));
 const files = names.map((path) => ({ path, url: base + (base.startsWith("https://raw.githubusercontent.com/") ? path : path.replace("/", "-")), sha256: createHash("sha256").update(readFileSync(join(dir, path))).digest("hex") }));
-const name = typeof meta.name === "string" ? meta.name : meta.name.en ?? Object.values(meta.name)[0];
-console.log(JSON.stringify({ id: meta.id, name, author: meta.author, description: meta.description ?? "", version: meta.version, ...(plugin ? { permissions: meta.permissions ?? [] } : {}), files }, null, 2));
+// name / description may be {"en":..,"tr":..}: the plain field stays a string (English), the map goes beside it. A plugin may also
+// translate them in lang/<code>.json as "plugin.name" / "plugin.description".
+const texts = (k) => {
+  if (typeof meta[k] === "object" && meta[k]) return meta[k];
+  const m = {};
+  if (plugin && existsSync(join(dir, "lang"))) for (const f of readdirSync(join(dir, "lang")).filter((f) => f.endsWith(".json"))) {
+    const v = JSON.parse(readFileSync(join(dir, "lang", f), "utf8"))["plugin." + k];
+    if (v) m[f.slice(0, -5)] = v;
+  }
+  return Object.keys(m).length ? m : undefined;
+};
+const plain = (k) => (typeof meta[k] === "string" ? meta[k] : meta[k]?.en ?? Object.values(meta[k] ?? {})[0] ?? "");
+console.log(JSON.stringify({ id: meta.id, name: plain("name"), nameI18n: texts("name"), author: meta.author, description: plain("description"), descriptionI18n: texts("description"), version: meta.version, ...(plugin ? { permissions: meta.permissions ?? [] } : {}), files }, null, 2));

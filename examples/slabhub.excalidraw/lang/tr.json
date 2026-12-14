@@ -1,0 +1,18 @@
+{
+  "plugin.name": "Excalidraw",
+  "plugin.description": "Excalidraw çizimlerini BeHu'da açar ve düzenler; notlara çizimin görüntüsünü gömer.",
+  "new.title": "Yeni çizim",
+  "cmd.new": "Yeni Excalidraw çizimi",
+  "slash.insert": "Çizim ekle",
+  "file.base": "Çizim",
+  "notFound": "Bulunamadı: {name}",
+  "link.pick": "Bağlanacak dosya",
+  "link.add": "Dosya bağla",
+  "link.change": "Bağlantıyı değiştir",
+  "link.remove": "Bağlantıyı kaldır",
+  "saveFailed": "Çizim kaydedilemedi: {e}",
+  "readFailed": "Bu çizim okunamadı; dosyaya dokunulmadı. {e}",
+  "readOnly": "Obsidian çizimi: salt okunur.",
+  "copy.suffix": " (BeHu)",
+  "copy.edit": "Kopyasını düzenle"
+}

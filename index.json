@@ -88,9 +88,17 @@
     {
       "id": "slabhub.excalidraw",
       "name": "Excalidraw",
+      "nameI18n": {
+        "en": "Excalidraw",
+        "tr": "Excalidraw"
+      },
       "author": "slabhub",
-      "description": "Excalidraw çizimlerini BeHu'da açar ve düzenler; notlara çizimin görüntüsünü gömer. / Open and edit Excalidraw drawings; embed their picture in notes.",
-      "version": "1.0.0",
+      "description": "Open and edit Excalidraw drawings; embed their picture in notes.",
+      "descriptionI18n": {
+        "en": "Open and edit Excalidraw drawings; embed their picture in notes.",
+        "tr": "Excalidraw çizimlerini BeHu'da açar ve düzenler; notlara çizimin görüntüsünü gömer."
+      },
+      "version": "1.3.0",
       "permissions": [
         "vault:read",
         "vault:write"
@@ -99,27 +107,37 @@
         {
           "path": "plugin.json",
           "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/plugin.json",
-          "sha256": "525405d7fd33ae2d7f08763c0133f4e6214c61cb8fb259923853afcd94a1e3be"
+          "sha256": "830bdceb97bda95f33a0322a6848b9af6676dd2259fd61b0a15923b23f071502"
         },
         {
           "path": "main.js",
           "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/main.js",
-          "sha256": "111ca9eb1b87fcfcb3f0bc4cef8d6fe90973dba96503bc4ac70463d01546d420"
+          "sha256": "507e927adaaf9a0c5e56a88dc15f8fbfacaf394dbebd2942651ba9d841986f70"
         },
         {
           "path": "styles.css",
           "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/styles.css",
-          "sha256": "974ce962f693862c46fc08378bce5d8bbb6ddcead8c122fc3b82f2fa9b69fe9f"
+          "sha256": "952bb3b00ea61f41c4c88659de33c874cf14824eb9df055a23311c0249dd71ea"
         },
         {
           "path": "README.md",
           "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/README.md",
-          "sha256": "2111d534250c289eaad670092d0d4e32196a0ac084a80432a927d976b73da5d8"
+          "sha256": "163e8f9cb169732730e175901b1bb12a9f6fab720f2cfc4fc7e1f6a4805a4aff"
         },
         {
           "path": "preview.png",
           "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/preview.png",
           "sha256": "0850fbfaa795e9a30b3f9edf7dd24d05a29578ee7dd2bdf3e4eb33517f896ccc"
+        },
+        {
+          "path": "lang/en.json",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/lang/en.json",
+          "sha256": "292ab76df8ef65773ac8489f249d8070d9a598593074272ce0444cceb23404dc"
+        },
+        {
+          "path": "lang/tr.json",
+          "url": "https://raw.githubusercontent.com/Slabhub/behu-community/main/examples/slabhub.excalidraw/lang/tr.json",
+          "sha256": "bf665623998fc4e2744a63200ec4371df193b00e2d282825a54980c95137d596"
         }
       ]
     }

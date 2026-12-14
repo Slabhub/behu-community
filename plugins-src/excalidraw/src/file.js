@@ -20,3 +20,22 @@ export function parseDrawing(path, text) {
 
 /** The picture notes show for `path`. */
 export const snapshotPath = (path) => path.replace(/\.md$/i, "") + ".svg";
+
+/** The file a shape's link names, or "" for web addresses and other schemes. */
+export function linkName(link) {
+  const s = String(link || "").trim();
+  const wiki = /^\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]$/.exec(s);
+  if (wiki) return wiki[1].trim();
+  return /^[a-z][a-z0-9+.-]*:/i.test(s) || s.startsWith("//") || s.startsWith("#") ? "" : s;
+}
+
+/** `name` (with or without folder and ".md") among the vault's files; the shortest path wins. */
+export function findFile(paths, name) {
+  const want = name.toLocaleLowerCase("tr");
+  if (!want) return "";
+  const hit = paths.filter((p) => {
+    const q = p.toLocaleLowerCase("tr");
+    return [q, q.replace(/\.md$/, "")].some((c) => c === want || c.endsWith("/" + want));
+  });
+  return hit.sort((a, b) => a.length - b.length)[0] || "";
+}

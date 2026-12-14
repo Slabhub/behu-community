@@ -13,11 +13,20 @@
 <id>/plugin.json     kimlik, sürüm, izinler (zorunlu)
 <id>/main.js         tek ES modülü: export function activate(ctx) (zorunlu)
 <id>/styles.css      isteğe bağlı
-<id>/lang/<dil>.json isteğe bağlı; plugin.json'da "locales"
+<id>/lang/en.json    zorunlu (yedek dil); diğerleri lang/<dil>.json, plugin.json'da "locales"
 <id>/data.json       ctx.storage burada saklar (paketlemeyin)
 ```
 
 `main.js` içinde `import` kullanılamaz. CodeMirror gibi ortak kütüphaneler `ctx.lib.cm.{state,view,language,autocomplete}` ve `ctx.lib.lezer.common` ile gelir; kendi kopyanızı gömmeyin. TypeScript ya da paketleyici kullanırsanız çıktı tek bir `main.js` olmalı.
+
+## Diller (zorunlu)
+
+Eklentinizde görünen her söz `lang/<dil>.json` içinde durur; koda yazılmaz. `lang/en.json` zorunludur: uygulamanın dili sizde yoksa İngilizce gösterilir. `plugin.json` içine `"locales": ["en", "tr"]` yazın.
+
+- Kayıtlara metin değil anahtar verin: `title: { key: "cmd.hello" }` (komut, `/` menüsü, "Yeni" menüsü, sağ tık menüsü, görünüm, ayar). Dil değişince kendiliğinden yenilenir. `title: ctx.t(…)` yazmayın: kayıt anındaki dilde donar.
+- Kendi DOM'unuzda (ve React bileşenlerinde) çizerken `ctx.t("anahtar", { n })` çağırın; `ctx.i18n.onLocaleChange` ile yeniden çizin.
+- Yeni dosya adlarını oluşturma anında `ctx.t("file.base")` ile üretin.
+- Eklenti listesindeki ad ve açıklama için `plugin.name` / `plugin.description` anahtarlarını ekleyin. `plugin.json` içindeki `description` düz metin ya da `{"en":…,"tr":…}` olabilir (ikincisi eski BeHu sürümlerinde okunmaz).
 
 ## README ve önizleme
 

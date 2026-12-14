@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "updated": "2026-12-14",
+  "models": [],
+  "packs": [
+    {"id": "multi-light", "name": {"en": "Light", "tr": "Hafif"}, "description": {"en": "Small models for machines with less than 8 GB of memory.", "tr": "8 GB'tan az bellekli bilgisayarlar için küçük modeller."}, "lang": "multi", "min_ram_gb": 0, "default": true, "picks": {"embed": "qwen3-embedding-0.6b", "generate": "qwen3.5-0.8b"}},
+    {"id": "multi-balanced", "name": {"en": "Balanced", "tr": "Dengeli"}, "description": {"en": "For 8 GB of memory, with a small reranker.", "tr": "8 GB bellek için; küçük bir sıralayıcıyla."}, "lang": "multi", "min_ram_gb": 8, "default": true, "picks": {"embed": "qwen3-embedding-0.6b", "generate": "qwen3.5-2b", "rerank": "qwen3-reranker-0.6b-q4"}},
+    {"id": "multi-strong", "name": {"en": "Strong", "tr": "Güçlü"}, "description": {"en": "For 16 GB of memory.", "tr": "16 GB bellek için."}, "lang": "multi", "min_ram_gb": 16, "default": true, "picks": {"embed": "qwen3-embedding-0.6b", "generate": "qwen3.5-2b", "rerank": "qwen3-reranker-0.6b"}},
+    {"id": "multi-full", "name": {"en": "Full", "tr": "Tam"}, "description": {"en": "For 32 GB and more, with the large reranker.", "tr": "32 GB ve üstü için; büyük sıralayıcıyla."}, "lang": "multi", "min_ram_gb": 32, "default": true, "picks": {"embed": "qwen3-embedding-0.6b", "generate": "qwen3.5-2b", "rerank": "qwen3-reranker-4b"}},
+    {"id": "tr-bilge", "name": {"en": "Turkish: Bilge embeddings", "tr": "Türkçe: Bilge gömme"}, "description": {"en": "An alternative to try: the Turkish and English embedding model Bilge. Not the default; compare it on your own notes.", "tr": "Denenebilecek bir seçenek: Türkçe ve İngilizce gömme modeli Bilge. Varsayılan değildir; kendi notlarınızda karşılaştırın."}, "lang": "tr", "min_ram_gb": 8, "default": false, "picks": {"embed": "bilge-embedding-1b", "generate": "qwen3.5-2b", "rerank": "qwen3-reranker-0.6b-q4", "stt": "seda-v0.1", "tts": "antalia-mini"}}
+  ]
+}

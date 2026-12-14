@@ -1,1 +1,1 @@
-{ "cmd.hello": "Say hello", "set.greeting": "Greeting", "bar": "hello × {n}", "slash.greet": "Greeting" }
+{ "plugin.description": "Inserts a greeting and counts how often you say hello.", "cmd.hello": "Say hello", "set.greeting": "Greeting", "bar": "hello × {n}", "slash.greet": "Greeting" }

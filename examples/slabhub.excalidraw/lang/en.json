@@ -1,0 +1,18 @@
+{
+  "plugin.name": "Excalidraw",
+  "plugin.description": "Open and edit Excalidraw drawings; embed their picture in notes.",
+  "new.title": "New drawing",
+  "cmd.new": "New Excalidraw drawing",
+  "slash.insert": "Insert drawing",
+  "file.base": "Drawing",
+  "notFound": "Not found: {name}",
+  "link.pick": "File to link",
+  "link.add": "Link file",
+  "link.change": "Change link",
+  "link.remove": "Remove link",
+  "saveFailed": "The drawing could not be saved: {e}",
+  "readFailed": "This drawing could not be read; the file was not touched. {e}",
+  "readOnly": "Obsidian drawing: read-only.",
+  "copy.suffix": " (copy)",
+  "copy.edit": "Edit a copy"
+}

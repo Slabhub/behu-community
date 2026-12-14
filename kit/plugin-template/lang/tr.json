@@ -1,1 +1,1 @@
-{ "cmd.hello": "Selam ver", "set.greeting": "Selam sözü", "bar": "selam × {n}", "slash.greet": "Selamlama" }
+{ "plugin.description": "Bir selam ekler ve kaç kez selam verdiğinizi sayar.", "cmd.hello": "Selam ver", "set.greeting": "Selam sözü", "bar": "selam × {n}", "slash.greet": "Selamlama" }

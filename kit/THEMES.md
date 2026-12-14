@@ -8,6 +8,10 @@ Bir tema, kasada `.behu/themes/<id>/` içinde bir `theme.json` (zorunlu) ve iste
 
 Pakete `README.md` ve `preview.png` (ya da GIF) ekleyin; kurulmadan önce kullanıcıya bunlar gösterilir.
 
+## Ad ve açıklama
+
+`name` ve `description` (isteğe bağlı) düz metin ya da dil başına yazılır: `{ "en": "Night", "tr": "Gece" }`. Uygulamanın dili yoksa İngilizce gösterilir; `en` her zaman bulunsun. Tema listesinde ve dizinde görünür.
+
 ## Roller
 
 | Anahtar | Nerede |

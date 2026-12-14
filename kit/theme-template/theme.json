@@ -1,6 +1,7 @@
 {
   "id": "your-theme",
   "name": { "en": "Your Theme", "tr": "Temanız" },
+  "description": { "en": "A warm, quiet theme.", "tr": "Sıcak, sakin bir tema." },
   "version": "1.0.0",
   "author": "yourname",
   "license": "MIT",
