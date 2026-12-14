@@ -27,4 +27,6 @@ const texts = (k) => {
   return Object.keys(m).length ? m : undefined;
 };
 const plain = (k) => (typeof meta[k] === "string" ? meta[k] : meta[k]?.en ?? Object.values(meta[k] ?? {})[0] ?? "");
-console.log(JSON.stringify({ id: meta.id, name: plain("name"), nameI18n: texts("name"), author: meta.author, description: plain("description"), descriptionI18n: texts("description"), version: meta.version, ...(plugin ? { permissions: meta.permissions ?? [] } : {}), files }, null, 2));
+// changelog.json {"<version>": {"en":..,"tr":..}}: only the current version's text goes into the entry; the file is not installed
+const notes = existsSync(join(dir, "changelog.json")) ? JSON.parse(readFileSync(join(dir, "changelog.json"), "utf8"))[meta.version] : undefined;
+console.log(JSON.stringify({ id: meta.id, name: plain("name"), nameI18n: texts("name"), author: meta.author, description: plain("description"), descriptionI18n: texts("description"), version: meta.version, ...(notes ? { notes } : {}), ...(plugin ? { permissions: meta.permissions ?? [] } : {}), files }, null, 2));

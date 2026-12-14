@@ -28,3 +28,7 @@ Pakete `README.md` ve `preview.png` (ya da GIF) ekleyin; kurulmadan önce kullan
 Vermediğiniz rol varsayılan "Fener" temasından gelir. `text` ile `bg` arasında en az 4,5:1 karşıtlık tutturun.
 
 Obsidian temanız varsa BeHu içe aktarabilir; dizine Obsidian biçiminde (`manifest.json` + `theme.css`) tema da gönderilebilir.
+
+## Güncelleme notu
+
+Tema klasörüne `changelog.json` koyun: `{"1.1.0": {"en": "What changed", "tr": "Ne değişti"}}`. `scripts/entry.mjs` o anki sürümün metnini `index.json` kaydına `notes` olarak yazar; dosya kurulmaz.

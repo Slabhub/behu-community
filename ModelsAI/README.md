@@ -13,3 +13,5 @@ It is model data only. BeHu fetches it only when the user presses "Update"; noth
 
 Tek bir hatalı kayıt dosyanın tümünü geçersiz kılar. / One bad entry refuses the whole file.
 Denetim / Check: `cd src-tauri && cargo test packs`.
+
+Optional top-level `"notes": {"en": "...", "tr": "..."}`: what changed; BeHu shows it next to the packs Update button.

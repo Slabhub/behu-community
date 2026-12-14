@@ -59,6 +59,10 @@ Pakete bir `README.md` ve en az bir `preview.png` (`.jpg`, `.gif`, `.webp` de ol
 
 Sürümler `x.y.z` biçimindedir. Kapanışta temizlik için ayrıca bir şey yapmanız gerekmez; kendi zamanlayıcı ya da dinleyicilerinizi `ctx.track(() => …)` ile kaydedin.
 
+## Güncelleme notu
+
+Klasöre `changelog.json` koyun: `{"1.1.0": {"en": "What changed", "tr": "Ne değişti"}}`. `entry.mjs` o anki sürümün metnini kayda `notes` olarak yazar; BeHu bunu "Güncelle" düğmesinin yanında gösterir. Dosya kurulmaz, `files` listesine eklemeyin.
+
 ## Dizine göndermek
 
 Dosyaları bir GitHub release'ine koyun, sonra:
